@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-azazex-your-session-has-expired-the-on-20261210-43s1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-line entry for the make.fun bounty: the session-expired notice, rewritten as painfully as possible.",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
